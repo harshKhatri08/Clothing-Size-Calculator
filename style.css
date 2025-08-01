@@ -1,0 +1,84 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    width:100%;
+    height:100%;
+}
+
+.container{
+    width:100%;
+    height:100%;
+    background-color: #e3e3e3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.size-box{
+    width:29rem;
+    height:24.5rem;
+    background-color: white;
+    border-radius: 1rem;
+    padding: 1.5rem;
+}
+
+h1{
+    font-size: 2rem;
+    font-family: sans-serif;
+    text-align: center;
+    font-weight: 500;
+}
+
+.measurements{
+    width:100%;
+    height:70%;
+   
+    margin: 1rem 0 0 0;
+}
+
+h2{
+    font-size: 1.5rem;
+    font-family: sans-serif;
+    font-weight: 400;
+}
+
+#width,#height{
+    width:100%;
+    height:3rem;
+    border: 2px solid rgb(157, 157, 157);
+    border-radius: .6rem;
+    outline: none;
+    font-size: 1.2rem;
+    font-family: sans-serif;
+    font-weight: 400;
+    padding: 1rem;
+    cursor: pointer;
+    margin-top: .4rem;
+}
+
+button{
+    width:100%;
+    height:3.2rem;
+    background-color: blue;
+    color:white;
+    font-size: 2rem;
+    font-family: sans-serif;
+    font-weight: 400;
+    border-radius: .5rem;
+    border: none;
+    cursor: pointer;
+    margin: 2rem 1rem 1rem 0rem;
+    
+}
+
+h3{
+    font-size: 1.5rem;
+    font-family: sans-serif;
+    font-weight: 400;
+    text-align: center;
+    margin-top: 1.8rem;
+}
